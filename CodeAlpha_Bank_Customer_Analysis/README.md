@@ -40,6 +40,3 @@ The analysis identified customer and campaign characteristics associated with te
 
 ## Author
 Adrushagoud Patil
-
-## Internship
-CodeAlpha – Data Analytics Internship
