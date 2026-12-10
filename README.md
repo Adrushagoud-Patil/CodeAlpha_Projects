@@ -1,4 +1,4 @@
-# Data Analytics Projects | CodeAlpha
+# Data Analytics Projects |
 
 **Author:** Adrushagoud Patil  
 **Aspiring Data Analyst | Python | SQL | Excel | Power BI**
